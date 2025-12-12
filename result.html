@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>세린이 결과</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>테스트 결과</h1>
+  <div id="result"></div>
+  <a href="index.html" class="restart-btn">다시 하기</a>
+</div>
+
+<script>
+const params = new URLSearchParams(location.search);
+const score = { dojeon:0, bunseok:0, sotong:0, gihoek:0 };
+
+["q1","q2","q3","q4"].forEach(q=>{
+  const v = params.get(q);
+  if(v) score[v]++;
+});
+
+let final = Object.keys(score).reduce((a,b)=>score[a]>=score[b]?a:b);
+
+const box = document.getElementById("result");
+
+const info = {
+  dojeon: {
+    img: "img/dojeon.png",
+    title: "도전세린이",
+    desc: "새로운 것에 적극적으로 도전하는 추진력의 세린이!"
+  },
+  bunseok: {
+    img: "img/bunseok.png",
+    title: "분석세린이",
+    desc: "논리와 분석을 기반으로 문제를 해결하는 세린이!"
+  },
+  sotong: {
+    img: "img/sotong.png",
+    title: "소통세린이",
+    desc: "사람과의 관계를 중시하고 조율을 잘하는 세린이!"
+  },
+  gihoek: {
+    img: "img/gihoek.png",
+    title: "기획세린이",
+    desc: "계획과 구조화를 잘하는 완벽주의 세린이!"
+  }
+};
+
+box.innerHTML = `
+  <img src="${info[final].img}" class="result-img">
+  <h2>${info[final].title}</h2>
+  <p>${info[final].desc}</p>
+`;
+
+</script>
+
+</body>
+</html>

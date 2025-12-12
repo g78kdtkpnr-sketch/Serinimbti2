@@ -1,0 +1,108 @@
+/* 귀여운 파스텔 스타일 */
+body {
+  font-family: 'Pretendard', sans-serif;
+  background: #FFF8EC;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: #4A3F35;
+}
+
+h1 {
+  margin-top: 30px;
+  font-size: 30px;
+  font-weight: 700;
+  color: #6B4F4F;
+}
+
+.container {
+  background: #FFFFFF;
+  width: 90%;
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.08);
+}
+
+.slogan-box {
+  background: #FFE8D5;
+  padding: 18px;
+  border-radius: 18px;
+  margin-bottom: 25px;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.05);
+}
+
+.slogan-line {
+  font-size: 18px;
+  margin: 4px 0;
+  color: #6B4F4F;
+  font-weight: 600;
+}
+
+.start-btn, .submit-btn, .restart-btn {
+  display: inline-block;
+  background: #FFB5C2;
+  padding: 14px 22px;
+  margin-top: 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  box-shadow: 0 4px 0 #E994A3;
+  transition: 0.2s;
+}
+
+.start-btn:hover,
+.submit-btn:hover,
+.restart-btn:hover {
+  background: #FF9CAE;
+}
+
+form {
+  background: white;
+  width: 90%;
+  max-width: 430px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+h3 {
+  margin-top: 20px;
+  color: #6B4F4F;
+}
+
+label {
+  display: block;
+  background: #FFF2E4;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  border: 1px solid #FFD8B8;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+label:hover {
+  background: #FFE8D5;
+}
+
+.result-img {
+  width: 180px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+#result h2 {
+  font-size: 26px;
+  color: #6B4F4F;
+}
+
+#result p {
+  font-size: 16px;
+  color: #6B4F4F;
+}
